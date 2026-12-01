@@ -13,6 +13,6 @@ jobs:
         with:
           submodules: recursive
 
-      - uses: depot/snapshot-action@v0.2.0
+      - uses: depot/snapshot-action@v1
         with:
           image: ${{ vars.BENCHMARK_SNAPSHOT_IMAGE }}
